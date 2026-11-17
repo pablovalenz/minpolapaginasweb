@@ -160,6 +160,9 @@ a:hover{color:var(--azul-hondo)}
 .footer-links a{white-space:nowrap}
 .footer-section a:hover{color:var(--celeste)}
 .footer-section .border-top{border-color:rgba(255,255,255,.15)!important}
+.pie-creditos{color:#fff;margin-bottom:0}
+.pie-creditos small{display:block;margin-top:8px;font-size:.72rem;color:rgba(195,203,218,.6)}
+.pie-creditos small a{color:rgba(195,203,218,.8)!important}
 .footer-logo{width:84px;height:84px;border-radius:50%;box-shadow:0 0 0 3px #fff;margin-bottom:18px}
 
 /* ---------- WhatsApp flotante ---------- */
